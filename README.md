@@ -41,7 +41,7 @@ Once on the page, you will see a list of files and folders. The main content is 
 
 ### Step 3: Access the Launch Platforms List
 
-You can open the `sites.md` file directly on GitHub. It contains all 222 launch platform entries.
+You can open the `sites.md` file directly on GitHub. It contains all 223 launch platform entries.
 
 - Each entry includes the platform name and a short description.
 - Platforms listed cover a wide range of options, from social forums to product directories.
@@ -70,7 +70,7 @@ Visit any platform from the list to create an account and submit your project. U
 
 The collection breaks down into:
 
-- **Launch Platforms:** Full list of 222 places that accept startup submissions.
+- **Launch Platforms:** Full list of 223 places that accept startup submissions.
 - **Top 20 Launch Sites:** The best-performing and most popular sites.
 - **Subreddits:** Relevant Reddit communities for indie hackers and promotions.
 - **Contributing:** How to add new sites or improve the list.
